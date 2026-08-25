@@ -1,0 +1,5 @@
+Diabetes|Insulin Therapy,Diet Counseling|Insulin,Metformin
+Hypertension|Blood Pressure Monitoring,Stress Relief|Amlodipine,Lisinopril
+Asthma|Inhaler Use,Allergy Testing|Salbutamol,Montelukast
+Heart Disease|Cardiac Rehab,Medication Adjustment|Atorvastatin,Beta Blockers
+Arthritis|Physical Therapy,Pain Management|Ibuprofen,Celecoxib

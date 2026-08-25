@@ -1,0 +1,30 @@
+101,Lina,34,Diabetes
+102,Omar,45,Hypertension
+103,Sara,29,Asthma
+104,Bilal,52,Heart Disease
+105,Maha,60,Arthritis
+106,Ali,50,Diabetes
+107,Hana,27,Hypertension
+108,Nour,41,Asthma
+109,Tariq,38,Heart Disease
+110,Fadi,56,Arthritis
+111,Dina,33,Diabetes
+112,Rami,44,Hypertension
+113,Layla,30,Asthma
+114,Ahmad,58,Heart Disease
+115,Reem,62,Arthritis
+116,Sami,49,Diabetes
+117,Yara,37,Hypertension
+118,Farah,25,Asthma
+119,Khaled,55,Heart Disease
+120,Salma,47,Arthritis
+121,Hadi,36,Diabetes
+122,Ruba,53,Hypertension
+123,Maya,32,Asthma
+124,Walid,59,Heart Disease
+125,Nada,63,Arthritis
+126,Saed,48,Diabetes
+127,Lamar,39,Hypertension
+128,Nader,31,Asthma
+129,Issa,57,Heart Disease
+130,Sara,46,Arthritis

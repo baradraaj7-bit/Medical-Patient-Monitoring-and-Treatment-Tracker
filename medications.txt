@@ -1,0 +1,15 @@
+M001,101,Insulin,10 units,Daily
+M002,101,Metformin,500 mg,Twice Daily
+M003,101,Insulin,10 units,Daily
+M004,102,Amlodipine,5 mg,Daily
+M005,102,Lisinopril,10 mg,Daily
+M006,102,Amlodipine,5 mg,Daily
+M007,103,Salbutamol,2 puffs,Daily
+M008,103,Montelukast,10 mg,Daily
+M009,103,Salbutamol,2 puffs,Daily
+M010,104,Atorvastatin,20 mg,Daily
+M011,104,Beta Blockers,50 mg,Daily
+M012,104,Atorvastatin,20 mg,Daily
+M013,105,Ibuprofen,400 mg,Daily
+M014,105,Celecoxib,200 mg,Daily
+M015,105,Ibuprofen,400 mg,Daily
